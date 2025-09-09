@@ -1,0 +1,58 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #dfe9f3, #ffffff);
+  color: #333;
+  margin: 0;
+}
+.game-wrapper { text-align: center; }
+header h1 { font-size: 3rem; color: #776e65; }
+.subtitle { margin-bottom: 20px; font-size: 1rem; color: #888; }
+.game-container { display: flex; flex-direction: column; align-items: center; }
+.game-board {
+  display: grid; grid-template-columns: repeat(4, 100px); grid-template-rows: repeat(4, 100px);
+  gap: 10px; background-color: #bbada0; padding: 10px; border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+.tile {
+  width: 100px; height: 100px; display: flex; justify-content: center; align-items: center;
+  font-weight: bold; font-size: 28px; border-radius: 8px; transition: all 0.2s ease-in-out;
+  background: #cdc1b4;
+}
+.tile-2    { background: #eee4da; color: #776e65; }
+.tile-4    { background: #ede0c8; color: #776e65; }
+.tile-8    { background: #f2b179; color: #f9f6f2; }
+.tile-16   { background: #f59563; color: #f9f6f2; }
+.tile-32   { background: #f67c5f; color: #f9f6f2; }
+.tile-64   { background: #f65e3b; color: #f9f6f2; }
+.tile-128  { background: #edcf72; color: #f9f6f2; font-size: 24px; }
+.tile-256  { background: #edcc61; color: #f9f6f2; font-size: 24px; }
+.tile-512  { background: #edc850; color: #f9f6f2; font-size: 22px; }
+.tile-1024 { background: #edc53f; color: #f9f6f2; font-size: 22px; }
+.tile-2048 { background: #edc22e; color: #f9f6f2; font-size: 20px; }
+.tile.new { animation: pop 0.3s ease-in-out; }
+@keyframes pop { 0% { transform: scale(0.7); } 100% { transform: scale(1); } }
+.score-panel { display: flex; gap: 15px; margin: 20px 0; }
+.score-box { background: #bbada0; padding: 10px 20px; border-radius: 8px; color: white; font-weight: bold; }
+button {
+  padding: 12px 25px; font-size: 18px; background: #8f7a66; color: white; border: none;
+  border-radius: 8px; cursor: pointer; transition: 0.2s;
+}
+button:hover { background: #5e4949; }
+footer { margin-top: 15px; font-size: 14px; color: #555; }
+/* Overlay */
+.overlay {
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7); display: flex; justify-content: center; align-items: center;
+}
+.overlay.hidden { display: none; }
+.overlay-content {
+  background: #fff; padding: 30px; border-radius: 10px; text-align: center;
+}
+@media (max-width: 768px) {
+  .game-board { grid-template-columns: repeat(4, 70px); grid-template-rows: repeat(4, 70px); }
+  .tile { width: 70px; height: 70px; font-size: 20px; }
+}

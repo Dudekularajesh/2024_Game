@@ -2,7 +2,7 @@
 
 A browser-based implementation of the classic 2048 puzzle game, built with HTML, CSS, and JavaScript.
 
-👉 [Play Online (GitHub Pages Demo)](https://your-username.github.io/2048_game/)
+👉 [Play Online (GitHub Pages Demo)](https://dudekularajesh.github.io/2024_Game/)
 
 ---
 
@@ -57,7 +57,7 @@ start index.html  # Windows
 4. Click **Save**.
 5. Your game will be live at:
    ```
-   https://your-username.github.io/2048_game/
+   https://dudekularajesh.github.io/2024_Game/
    ```
 
 ---
@@ -71,9 +71,9 @@ start index.html  # Windows
 
 ## 📸 Screenshot
 
-(Add a screenshot of your game here if you want!)
+(Here is how the game looks:)
 
-![2048 Game Screenshot](screenshot.png)
+![2048 Game Screenshot](assets/game_pic_1.png)
 
 ---
 
